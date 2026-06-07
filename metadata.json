@@ -1,0 +1,6 @@
+{
+  "name": "YouTube Music Player",
+  "description": "A minimalist music streaming app powered by YouTube live search and background-capable playback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
